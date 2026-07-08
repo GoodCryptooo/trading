@@ -14,9 +14,9 @@
   --ink:#1c2430;
   --muted:#5c6472;
   --muted-dim:#8b93a1;
-  --signal-red:#f0537a;
-  --signal-red-deep:#c53961;
-  --signal-red-soft:#fbe6ec;
+  --signal-red:#c9a227;
+  --signal-red-deep:#8a6a1a;
+  --signal-red-soft:#f7ecd3;
   --signal-green:#1fa77a;
   --border:#e7e1d3;
 }
@@ -36,8 +36,8 @@ header .logo{color:#fff;}
 .header-row{display:flex;align-items:center;justify-content:space-between;}
 .logo{display:flex;align-items:center;gap:10px;font-family:'Unbounded',sans-serif;font-weight:700;font-size:14.5px;letter-spacing:.01em;color:var(--ink);}
 .logo-mark{width:32px;height:32px;border-radius:50%;border:2px solid var(--signal-red);display:flex;align-items:center;justify-content:center;font-family:'Unbounded',sans-serif;font-weight:800;font-size:15px;color:var(--signal-red);flex-shrink:0;}
-.nav-cta{font-size:13.5px;font-weight:600;background:var(--signal-red);color:#2a0512;padding:10px 20px;border-radius:100px;border:none;cursor:pointer;transition:background .15s ease;}
-.nav-cta:hover{background:#f56d8e;}
+.nav-cta{font-size:13.5px;font-weight:600;background:var(--signal-red);color:#1c2430;padding:10px 20px;border-radius:100px;border:none;cursor:pointer;transition:background .15s ease;}
+.nav-cta:hover{background:#ddbd52;}
 .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:var(--signal-red-deep);text-transform:uppercase;font-weight:600;margin-bottom:16px;display:inline-block;}
 
 /* ---------- Hero (full viewport photo) ---------- */
@@ -52,12 +52,12 @@ header .logo{color:#fff;}
 }
 .hero .wrap{position:relative;}
 .hero-inner{max-width:640px;}
-.hero .eyebrow{color:#ffb9ca;}
+.hero .eyebrow{color:#f0d9a0;}
 .hero h1{font-family:'Unbounded',sans-serif;font-size:clamp(36px,6vw,60px);font-weight:800;line-height:1.08;letter-spacing:-0.01em;margin-bottom:22px;color:#fff;}
 .hero h1 span{color:var(--signal-red);}
 .hero p.sub{color:#eceef2;font-size:18px;max-width:500px;margin-bottom:34px;opacity:.92;}
-.cta{display:inline-flex;align-items:center;gap:10px;background:var(--signal-red);color:#2a0512;font-weight:700;font-size:15.5px;padding:17px 30px;border-radius:10px;border:none;cursor:pointer;transition:transform .15s ease, background .15s ease, box-shadow .15s ease;box-shadow:0 12px 30px -10px rgba(240,83,122,.55);}
-.cta:hover{background:#f56d8e;transform:translateY(-2px);}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--signal-red);color:#1c2430;font-weight:700;font-size:15.5px;padding:17px 30px;border-radius:10px;border:none;cursor:pointer;transition:transform .15s ease, background .15s ease, box-shadow .15s ease;box-shadow:0 12px 30px -10px rgba(201,162,39,.55);}
+.cta:hover{background:#ddbd52;transform:translateY(-2px);}
 .cta:focus-visible{outline:3px solid #fff;outline-offset:3px;}
 .cta-note{display:block;margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#cfd3da;letter-spacing:.02em;}
 
@@ -130,7 +130,7 @@ section{padding:96px 0;}
 }
 .included{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
 .included-item{display:flex;gap:14px;align-items:flex-start;padding:22px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.9);backdrop-filter:blur(4px);}
-.included-item .mark{width:22px;height:22px;border-radius:50%;background:var(--signal-red);color:#2a0512;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:2px;}
+.included-item .mark{width:22px;height:22px;border-radius:50%;background:var(--signal-red);color:#1c2430;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:2px;}
 .included-item h4{font-size:15px;font-weight:600;margin-bottom:4px;}
 .included-item p{color:var(--muted);font-size:13.5px;}
 
@@ -146,7 +146,7 @@ section{padding:96px 0;}
 .plaque .eyebrow{color:var(--signal-red);}
 .plaque h2{font-family:'Unbounded',sans-serif;font-size:clamp(24px,3.2vw,32px);font-weight:700;margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto;color:#fff;}
 .plaque .price-tag{font-family:'JetBrains Mono',monospace;font-size:13px;color:#cfd3da;margin-bottom:28px;}
-.plaque .value-prop{color:#e3e6ec;font-size:15.5px;max-width:480px;margin:0 auto 22px;line-height:1.55;border:1px solid rgba(240,83,122,.4);border-radius:12px;padding:16px 20px;background:rgba(240,83,122,.08);}
+.plaque .value-prop{color:#e3e6ec;font-size:15.5px;max-width:480px;margin:0 auto 22px;line-height:1.55;border:1px solid rgba(201,162,39,.4);border-radius:12px;padding:16px 20px;background:rgba(201,162,39,.08);}
 
 /* ---------- FAQ ---------- */
 .faq-item{border-bottom:1px solid var(--border);padding:22px 0;}
@@ -189,7 +189,7 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
     <div class="hero-inner reveal is-visible">
       <span class="eyebrow">Вводный курс</span>
       <h1>Хватит сливать депозит <span>на эмоциях</span></h1>
-      <p class="sub">Теория трейдинга без воды: словарь, уровни, флэт, объёмы, паттерны и психология. Всё, чтобы начать читать рынок осознанно, а не наугад.</p>
+      <p class="sub">Теория трейдинга без воды: сленг и термины, уровни, флэт, объёмы, паттерны и психология. Всё, чтобы начать читать рынок осознанно, а не наугад.</p>
       <button class="cta" onclick="window.open('https://t.me/G0_Trade_bot','_blank')">Начать обучение</button>
       <span class="cta-note">39 USDT · доступ открывается сразу после оплаты</span>
     </div>
@@ -230,26 +230,26 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
       <div class="module reveal">
         <span class="module-badge">01</span>
         <svg class="module-viz" viewBox="0 0 300 56" width="100%" height="56">
-          <rect x="4" y="6" width="70" height="24" rx="12" fill="#fbe6ec"></rect>
-          <text x="16" y="22" font-family="JetBrains Mono" font-size="11" fill="#c53961" font-weight="700">лонг</text>
+          <rect x="4" y="6" width="70" height="24" rx="12" fill="#f7ecd3"></rect>
+          <text x="16" y="22" font-family="JetBrains Mono" font-size="11" fill="#8a6a1a" font-weight="700">лонг</text>
           <rect x="82" y="6" width="70" height="24" rx="12" fill="#eef0f2"></rect>
           <text x="94" y="22" font-family="JetBrains Mono" font-size="11" fill="#1c2430" font-weight="700">шорт</text>
           <rect x="160" y="6" width="100" height="24" rx="12" fill="#eef0f2"></rect>
           <text x="172" y="22" font-family="JetBrains Mono" font-size="11" fill="#1c2430" font-weight="700">POC</text>
         </svg>
-        <h3>Словарь трейдера</h3>
-        <p>50+ терминов, без которых любой разбор графика звучит как другой язык: от «лонга» и «имбаланса» до «ликвидности» и «дивергенции». Стартуем отсюда, чтобы дальше всё было понятно с первого раза.</p>
+        <h3>База для новичков</h3>
+        <p>Сленг, термины и инструменты трейдинга от А до Я: «лонг», «имбаланс», «ликвидность», «дивергенция» и ещё 50+ слов, без которых любой разбор графика звучит как другой язык. Стартуем отсюда, чтобы дальше всё было понятно с первого раза.</p>
       </div>
 
       <div class="module reveal">
         <span class="module-badge">02</span>
         <svg class="module-viz" viewBox="0 0 300 56" width="100%" height="56">
-          <text x="4" y="10" font-family="JetBrains Mono" font-size="8" fill="#c53961" font-weight="700">СОПРОТИВЛЕНИЕ</text>
-          <line x1="0" y1="16" x2="300" y2="16" stroke="#f0537a" stroke-width="1.6"></line>
+          <text x="4" y="10" font-family="JetBrains Mono" font-size="8" fill="#8a6a1a" font-weight="700">СОПРОТИВЛЕНИЕ</text>
+          <line x1="0" y1="16" x2="300" y2="16" stroke="#c9a227" stroke-width="1.6"></line>
           <polyline points="10,44 40,30 70,16 100,32 130,16 160,36 190,16" fill="none" stroke="#1c2430" stroke-width="1.6"></polyline>
-          <circle cx="70" cy="16" r="3" fill="#f0537a"></circle>
-          <circle cx="130" cy="16" r="3" fill="#f0537a"></circle>
-          <circle cx="190" cy="16" r="3" fill="#f0537a"></circle>
+          <circle cx="70" cy="16" r="3" fill="#c9a227"></circle>
+          <circle cx="130" cy="16" r="3" fill="#c9a227"></circle>
+          <circle cx="190" cy="16" r="3" fill="#c9a227"></circle>
           <line x1="0" y1="46" x2="300" y2="46" stroke="#8b93a1" stroke-width="1.6"></line>
           <text x="4" y="55" font-family="JetBrains Mono" font-size="8" fill="#5c6472" font-weight="700">ПОДДЕРЖКА</text>
         </svg>
@@ -260,11 +260,11 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
       <div class="module reveal">
         <span class="module-badge">03</span>
         <svg class="module-viz" viewBox="0 0 300 56" width="100%" height="56">
-          <line x1="0" y1="14" x2="300" y2="14" stroke="#f0537a" stroke-width="1.5" stroke-dasharray="4 4"></line>
-          <line x1="0" y1="42" x2="300" y2="42" stroke="#f0537a" stroke-width="1.5" stroke-dasharray="4 4"></line>
-          <rect x="0" y="14" width="300" height="28" fill="#f0537a" opacity=".06"></rect>
+          <line x1="0" y1="14" x2="300" y2="14" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="4 4"></line>
+          <line x1="0" y1="42" x2="300" y2="42" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="4 4"></line>
+          <rect x="0" y="14" width="300" height="28" fill="#c9a227" opacity=".06"></rect>
           <polyline points="10,28 40,20 70,34 100,22 130,32 160,20 190,30 220,22 250,32" fill="none" stroke="#1c2430" stroke-width="1.6"></polyline>
-          <text x="252" y="12" font-family="JetBrains Mono" font-size="8" fill="#c53961" font-weight="700">ДИАПАЗОН</text>
+          <text x="252" y="12" font-family="JetBrains Mono" font-size="8" fill="#8a6a1a" font-weight="700">ДИАПАЗОН</text>
         </svg>
         <h3>Флэт и боковик</h3>
         <p>Торговля в диапазоне: где именно границы, куда встаёт лимитная заявка и почему вход посередине коридора — почти всегда ошибка.</p>
@@ -275,8 +275,8 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
         <svg class="module-viz" viewBox="0 0 300 56" width="100%" height="56">
           <rect x="10" y="6" width="14" height="40" fill="#1fa77a" opacity=".8"></rect>
           <rect x="30" y="18" width="14" height="28" fill="#1fa77a" opacity=".9"></rect>
-          <rect x="50" y="0" width="14" height="46" fill="#f0537a"></rect>
-          <text x="46" y="10" font-family="JetBrains Mono" font-size="8" fill="#c53961" font-weight="700">POC</text>
+          <rect x="50" y="0" width="14" height="46" fill="#c9a227"></rect>
+          <text x="46" y="10" font-family="JetBrains Mono" font-size="8" fill="#8a6a1a" font-weight="700">POC</text>
           <rect x="70" y="16" width="14" height="30" fill="#1fa77a" opacity=".6"></rect>
           <rect x="90" y="26" width="14" height="20" fill="#1fa77a" opacity=".4"></rect>
           <text x="112" y="30" font-family="JetBrains Mono" font-size="8" fill="#5c6472" font-weight="700">ОБЪЁМ</text>
@@ -291,8 +291,8 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
           <polyline points="10,44 60,20 110,44" fill="none" stroke="#1c2430" stroke-width="1.6"></polyline>
           <polyline points="110,44 160,10 210,44" fill="none" stroke="#1c2430" stroke-width="1.6"></polyline>
           <circle cx="60" cy="20" r="3.5" fill="#8b93a1"></circle>
-          <circle cx="160" cy="10" r="3.5" fill="#f0537a"></circle>
-          <text x="222" y="14" font-family="JetBrains Mono" font-size="8" fill="#c53961" font-weight="700">ДВОЙНАЯ ВЕРШИНА</text>
+          <circle cx="160" cy="10" r="3.5" fill="#c9a227"></circle>
+          <text x="222" y="14" font-family="JetBrains Mono" font-size="8" fill="#8a6a1a" font-weight="700">ДВОЙНАЯ ВЕРШИНА</text>
         </svg>
         <h3>Паттерны и структура</h3>
         <p>Разворотные фигуры и продолжение тренда — двойные вершины, флаги, треугольники. Без эзотерики, только логика того, кто на рынке кого перекупает.</p>
@@ -302,8 +302,8 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
         <span class="module-badge">06</span>
         <svg class="module-viz" viewBox="0 0 300 56" width="100%" height="56">
           <polyline points="10,44 50,34 90,39 130,14 150,24" fill="none" stroke="#8b93a1" stroke-width="1.6"></polyline>
-          <polygon points="150,24 145,14 158,16" fill="#f0537a"></polygon>
-          <text x="164" y="18" font-family="JetBrains Mono" font-size="9" fill="#c53961" font-weight="700">СТОП</text>
+          <polygon points="150,24 145,14 158,16" fill="#c9a227"></polygon>
+          <text x="164" y="18" font-family="JetBrains Mono" font-size="9" fill="#8a6a1a" font-weight="700">СТОП</text>
           <text x="164" y="32" font-family="JetBrains Mono" font-size="8" fill="#5c6472" font-weight="700">РЕВЕНДЖ-ВХОД</text>
         </svg>
         <h3>Психология трейдера</h3>
@@ -381,7 +381,7 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
     <div class="wrap">
       <span class="eyebrow reveal">Доступ к курсу</span>
       <h2 class="reveal">Всё, что нужно — в одном коротком курсе</h2>
-      <p class="value-prop reveal">Такую же базу продают за 200, 500 или 1000 долларов — суть информации от цены не меняется. Здесь то же самое: словарь, уровни, флэт, объёмы, паттерны, психология. Без переплаты за упаковку.</p>
+      <p class="value-prop reveal">Мы не претендуем на какую-то уникальную магию — база трейдинга у всех примерно одна: сленг и термины, уровни, флэт, объёмы, паттерны, психология. Мы просто собрали всё это в одном курсе, по-человечески и без воды, и не стали накручивать цену за красивую упаковку.</p>
       <p class="price-tag reveal mono">39 USDT · разовый платёж · доступ навсегда</p>
       <button class="cta reveal" onclick="window.open('https://t.me/G0_Trade_bot','_blank')">Начать обучение</button>
     </div>
@@ -397,7 +397,7 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
 
     <details class="faq-item reveal">
       <summary>Нужен ли опыт трейдинга?<span class="plus">+</span></summary>
-      <p>Нет. Курс начинается со словаря и базовых понятий, дальше — к более конкретным темам вроде уровней, объёмов и паттернов.</p>
+      <p>Нет. Курс начинается со сленга и базовых терминов, дальше — к более конкретным темам вроде уровней, объёмов и паттернов.</p>
     </details>
     <details class="faq-item reveal">
       <summary>Как оплатить?<span class="plus">+</span></summary>
@@ -422,7 +422,7 @@ footer .mono{color:var(--muted-dim);font-size:12px;}
 </footer>
 
 <script>
-const topics = ['СЛОВАРЬ','УРОВНИ','ФЛЭТ','POC','ОБЪЁМЫ','ПАТТЕРНЫ','ПСИХОЛОГИЯ'];
+const topics = ['СЛЕНГ','УРОВНИ','ФЛЭТ','POC','ОБЪЁМЫ','ПАТТЕРНЫ','ПСИХОЛОГИЯ'];
 const track = document.getElementById('marqueeTrack');
 const fullSet = [...topics, ...topics, ...topics, ...topics];
 fullSet.forEach(t=>{
